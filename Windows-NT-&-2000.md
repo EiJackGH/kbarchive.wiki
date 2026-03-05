@@ -21,5 +21,5 @@ Unlike the 9x line, NT 4.0 and 2000 removed direct hardware access for applicati
 
 ---
 ### 📚 Featured NT Articles
-* [KB244677]: Windows 2000 Stop 0x1E Troubleshooting
+* [KB244677](https://github.com/EiJackGH/kbarchive/wiki/KB244677): Windows 2000 Stop 0x1E Troubleshooting
 * [KB155197]: Configuring NT 4.0 Dual-Boot with Win95
