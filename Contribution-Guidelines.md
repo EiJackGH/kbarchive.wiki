@@ -14,24 +14,7 @@ We focus on "Digital Archaeology"—the recovery and preservation of knowledge f
 
 ---
 
-### 🗂️ 2. Metadata Requirements
-Every new article must include a YAML frontmatter block. While our schema is flexible, a complete entry ensures the **BotBuilder-js** can correctly categorize your contribution.
-
-
-
-**Standard Template:**
----
-kb_id: [Integer]
-title: "[Article Title]"
-product: "[Target OS/Software]"
-category: "[Hardware/Kernel/Dev/Setup]"
-last_archived: YYYY-MM-DD
-status: "Archived"
----
-
----
-
-### 📂 3. Directory Structure
+### 📂 2. Directory Structure
 All contributions should be placed in the appropriate subdirectory within `kb-data/`.
 
 * `kb-data/windows-9x/`: 95, 98, ME related content.
@@ -41,7 +24,7 @@ All contributions should be placed in the appropriate subdirectory within `kb-da
 
 ---
 
-### 🚀 4. The Contribution Workflow
+### 🚀 3. The Contribution Workflow
 We utilize an automated CI/CD pipeline to maintain the archive index.
 
 
@@ -53,7 +36,7 @@ We utilize an automated CI/CD pipeline to maintain the archive index.
 
 ---
 
-### 💻 5. Automated Indexing Code
+### 💻 4. Automated Indexing Code
 For developers looking to improve the archival tools, our indexer follows this logic:
 
 ```python
